@@ -1,0 +1,231 @@
+/* Estilos Generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #333;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    background-color: #fff;
+}
+
+header h1 {
+    font-family: 'Times New Roman', serif; /* Simula la tipografía del boceto */
+    font-size: 2.5em;
+    color: #204060; /* Color azul oscuro similar al del logo */
+    margin: 0;
+    padding-bottom: 10px;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background-color: #f8f8f8; /* Fondo sutil para la barra de navegación */
+    border-top: 1px solid #eee;
+}
+
+header nav ul li {
+    flex: 1; /* Distribuye los elementos equitativamente */
+    text-align: center;
+    border-right: 1px solid #eee;
+}
+
+header nav ul li:last-child {
+    border-right: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 15px 20px;
+    display: block;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    background-color: #e0e0e0;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 400px; /* Ajusta la altura según sea necesario */
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Asegura que la imagen cubra todo el espacio */
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.4); /* Fondo semi-transparente para el texto */
+    border-radius: 10px;
+}
+
+.hero-text h2 {
+    font-family: 'Brush Script MT', cursive; /* Simula la tipografía manuscrita */
+    font-size: 4em;
+    margin: 0;
+    line-height: 1;
+    color: #E2B04E; /* Un color amarillo/dorado para el texto */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    transform: rotate(-5deg); /* Ligera inclinación como en el boceto */
+}
+
+/* Sección de Destacados */
+.destacados {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Columnas responsivas */
+    gap: 20px;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 150px; /* Altura fija para las imágenes */
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.card h3 {
+    font-size: 1.1em;
+    margin: 15px 10px 10px 10px;
+    color: #333;
+}
+
+.card button {
+    background-color: #4CAF50; /* Color verde para el botón */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+}
+
+.card button:hover {
+    background-color: #45a049;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan en pantallas pequeñas */
+    background-color: #204060; /* Color azul oscuro similar al del encabezado */
+    color: white;
+    padding: 40px 20px;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+footer .contacto,
+footer .opiniones {
+    flex: 1;
+    min-width: 280px; /* Ancho mínimo para cada sección del footer */
+    max-width: 45%;
+}
+
+footer h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: #E2B04E; /* Color dorado para los títulos del footer */
+    border-bottom: 2px solid #E2B04E;
+    padding-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+footer a {
+    color: #E2B04E;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+/* Media Queries para Responsividad */
+@media (max-width: 768px) {
+    header nav ul {
+        flex-direction: column;
+    }
+
+    header nav ul li {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    .hero {
+        height: 300px;
+    }
+
+    .hero-text h2 {
+        font-size: 3em;
+    }
+
+    .destacados {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer .contacto,
+    footer .opiniones {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    .hero-text h2 {
+        font-size: 2.5em;
+    }
+}
